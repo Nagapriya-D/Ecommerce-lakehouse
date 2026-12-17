@@ -108,16 +108,6 @@ The project focuses on scalable data architecture, batch processing, CDC, stream
 - Keep infrastructure lightweight for an 8 GB RAM development machine.
 - Document architectural decisions and trade-offs.
 
-## Deliberately Excluded
-
-- Azure Data Factory
-- Azure Databricks
-- Azure Event Hubs
-- Apache Iceberg
-- Apache Hudi
-- Kubernetes
-- Mandatory paid cloud services
-
 ## Development Roadmap
 
 1. Local development environment and GitHub setup
@@ -152,3 +142,4 @@ ecommerce-lakehouse/
 ## Project Outcome
 
 Build a production-oriented data engineering platform and develop the architectural judgement and practical skills expected of an experienced Data Engineer working with modern lakehouse systems.
+
